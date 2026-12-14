@@ -1,0 +1,22 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "DFG2_Sales_Transformation",
+  "queryGroups": [],
+  "documentLocale": "en-CA",
+  "queriesMetadata": {
+    "Sales_Input xlsx": {
+      "queryId": "1803b994-6b54-407c-8686-1fcee5ee8f95",
+      "queryName": "Sales_Input xlsx"
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"b688c3e5-34a4-482a-9fd7-05487925d959\",\"DatasourceId\":\"54f8405e-fde0-4ecf-a2a4-24d5cad53d72\"}"
+    }
+  ]
+}

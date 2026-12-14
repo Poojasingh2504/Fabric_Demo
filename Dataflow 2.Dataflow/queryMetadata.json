@@ -1,0 +1,35 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Dataflow 2",
+  "queryGroups": [],
+  "documentLocale": "en-CA",
+  "queriesMetadata": {
+    "Sales_Input xlsx": {
+      "queryId": "18a9c76a-9850-458d-a669-df7c00cd3688",
+      "queryName": "Sales_Input xlsx",
+      "loadEnabled": false
+    },
+    "Sales_Input xlsx_DataDestination": {
+      "queryId": "e835bef7-f937-4bdf-a829-19f480bae69f",
+      "queryName": "Sales_Input xlsx_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "Sales_Input xlsx_DataDestinationTransform": {
+      "queryId": "7c51ad70-954f-44d6-beb0-7dc4e3aac8a3",
+      "queryName": "Sales_Input xlsx_DataDestinationTransform",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"b688c3e5-34a4-482a-9fd7-05487925d959\",\"DatasourceId\":\"54f8405e-fde0-4ecf-a2a4-24d5cad53d72\"}"
+    }
+  ]
+}

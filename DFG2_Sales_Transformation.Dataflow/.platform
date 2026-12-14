@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "DFG2_Sales_Transformation"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2c2435c1-e40c-a26e-4b22-ea83fbd102d7"
+  }
+}
